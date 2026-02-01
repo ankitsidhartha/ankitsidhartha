@@ -1,16 +1,23 @@
-## Hi there 👋
+## Hi, I'm Ankit Kumar 👋
 
-<!--
-**ankitsidhartha/ankitsidhartha** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 BTech CSE Student  
+💼 Placement-focused Software Developer  
+💻 Strong in C++, Java, Python, Web Development  
+☁️ Learning AWS & Cloud
 
-Here are some ideas to get you started:
+### 🔹 What I Do
+- Solve Data Structures & Algorithms problems
+- Build real-world web applications
+- Write clean, readable code
+- Continuously improve problem-solving skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔹 Tech Stack
+- Languages: C++, Java, Python
+- Web: HTML, CSS, JavaScript
+- Tools: Git, GitHub
+- Cloud: AWS (Beginner)
+
+### 🔹 Currently Working On
+- Placement-focused projects
+- Improving DSA consistency
+- Writing better project documentation
